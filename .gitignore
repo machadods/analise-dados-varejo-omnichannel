@@ -1,0 +1,12 @@
+# Power BI temporary/cache files (NOT the main .pbix)
+*.pbix.tmp
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Docker volumes (segurança)
+postgres_data
